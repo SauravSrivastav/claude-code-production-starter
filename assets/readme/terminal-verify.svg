@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Successful verification terminal screenshot</title>
+  <desc id="desc">Terminal showing npm run verify with lint, four tests, and formatting passing.</desc>
+  <rect width="1200" height="630" rx="24" fill="#0b1220"/>
+  <rect width="1200" height="62" rx="24" fill="#1e293b"/>
+  <circle cx="38" cy="31" r="9" fill="#fb7185"/>
+  <circle cx="68" cy="31" r="9" fill="#fbbf24"/>
+  <circle cx="98" cy="31" r="9" fill="#34d399"/>
+  <text x="600" y="39" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="18">Terminal — first verification</text>
+  <g font-family="monospace" font-size="22">
+    <text x="48" y="112" fill="#93c5fd">starter %</text>
+    <text x="175" y="112" fill="#f8fafc">npm run verify</text>
+    <text x="48" y="162" fill="#94a3b8">&gt; npm run lint &amp;&amp; npm test &amp;&amp; npm run format</text>
+    <text x="48" y="214" fill="#86efac">✓ Lint checks passed.</text>
+    <text x="48" y="260" fill="#86efac">✓ GET /health returns service health</text>
+    <text x="48" y="302" fill="#86efac">✓ unknown routes return 404</text>
+    <text x="48" y="344" fill="#86efac">✓ createStatus returns deterministic service health</text>
+    <text x="48" y="386" fill="#86efac">✓ createStatus rejects invalid dates</text>
+    <text x="48" y="438" fill="#86efac">✓ Formatting checks passed.</text>
+    <rect x="40" y="478" width="1120" height="92" rx="12" fill="#052e2b" stroke="#14b8a6"/>
+    <text x="70" y="520" fill="#5eead4">All production gates passed.</text>
+    <text x="70" y="552" fill="#a7f3d0">The starter is ready to use.</text>
+  </g>
+</svg>

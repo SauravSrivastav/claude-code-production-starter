@@ -1,0 +1,18 @@
+{
+  "name": "claude-code-production-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A production-minded Claude Code project starter",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "lint": "node scripts/lint.mjs",
+    "format": "node scripts/format.mjs",
+    "verify": "npm run lint && npm test && npm run format"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

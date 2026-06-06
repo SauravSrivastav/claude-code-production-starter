@@ -1,0 +1,11 @@
+# Local Project Notes
+
+This file is for machine-specific context and is ignored by Git after you copy
+it to `CLAUDE.local.md`.
+
+- Preferred local port: 3000
+- Local runtime notes:
+- Personal workflow notes:
+
+Never store production credentials here. Use your operating system's credential
+manager or an approved secrets manager.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Safety hook terminal screenshot</title>
+  <desc id="desc">Terminal showing a destructive command blocked and a release command requiring approval.</desc>
+  <rect width="1200" height="630" rx="24" fill="#0b1220"/>
+  <rect width="1200" height="62" rx="24" fill="#1e293b"/>
+  <circle cx="38" cy="31" r="9" fill="#fb7185"/>
+  <circle cx="68" cy="31" r="9" fill="#fbbf24"/>
+  <circle cx="98" cy="31" r="9" fill="#34d399"/>
+  <text x="600" y="39" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="18">Claude Code — safety hooks</text>
+  <g font-family="monospace" font-size="21">
+    <text x="48" y="115" fill="#93c5fd">Claude wants to run:</text>
+    <text x="48" y="155" fill="#f8fafc">git reset --hard HEAD</text>
+    <rect x="40" y="184" width="1120" height="96" rx="12" fill="#450a0a" stroke="#ef4444"/>
+    <text x="70" y="222" fill="#fca5a5">BLOCKED</text>
+    <text x="70" y="258" fill="#fecaca">Destructive command. Use a safer explicit workflow.</text>
+    <text x="48" y="348" fill="#93c5fd">Claude wants to run:</text>
+    <text x="48" y="388" fill="#f8fafc">git push origin main</text>
+    <text x="48" y="438" fill="#86efac">✓ npm run verify passed</text>
+    <rect x="40" y="470" width="1120" height="104" rx="12" fill="#422006" stroke="#f59e0b"/>
+    <text x="70" y="508" fill="#fcd34d">APPROVAL REQUIRED</text>
+    <text x="70" y="542" fill="#fde68a">Human confirmation is still required.</text>
+    <text x="70" y="568" fill="#fde68a">Claude cannot push or deploy by itself.</text>
+  </g>
+</svg>
